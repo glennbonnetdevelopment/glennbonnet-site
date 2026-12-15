@@ -176,6 +176,8 @@ details p { margin-bottom: 0; }
 }
 .shots figure.watch { flex-basis: 200px; align-self: center; }
 .shots figure.watch img { border-radius: 40px; background: #000; }
+.shots.wide figure { flex-basis: min(620px, 86vw); }
+.shots.wide img { border-radius: 12px; }
 .shots figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 12px; text-align: center; }
 .privacy-note { margin-top: 40px; }
 .privacy-note p { color: var(--text); margin-bottom: 16px; }
